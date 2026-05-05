@@ -1,4 +1,4 @@
-<img width="1280" height="769" alt="newdesign11" src="https://github.com/user-attachments/assets/bbfc5bbf-7642-468f-ba04-38d102b23914" />- Nama database: db_kingjemsversion
+- Nama database: db_kingjemsversion
 - Struktur buat index.php, show_kingjems.php (untuk menampilkan dengan format [buku], [pasal], [ayat])
 - CEK HASIL DATABASE
 Setelah selesai, pastikan:
